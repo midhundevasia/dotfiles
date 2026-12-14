@@ -1,0 +1,52 @@
+# Global gitignore — applies to every repo on this Mac (git reads ~/.config/git/ignore automatically)
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# Dependencies & build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.next/
+.turbo/
+coverage/
+
+# Logs & temp
+*.log
+npm-debug.log*
+.cache/
+tmp/
+
+# Claude Code — personal per-project settings (shared .claude/settings.json is still committed)
+.claude/settings.local.json
+CLAUDE.local.md

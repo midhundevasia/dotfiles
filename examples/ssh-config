@@ -1,0 +1,9 @@
+# Example ~/.ssh/config. Not linked automatically: an existing SSH config would be moved aside.
+# To use it: copy to home/.ssh/config, edit, then run ./install.sh.
+# Never put private keys in this repo; only the config that points at them.
+
+Host github.com
+  IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
+  AddKeysToAgent yes
+  UseKeychain yes

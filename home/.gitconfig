@@ -1,0 +1,15 @@
+# ~/.gitconfig: replace the two placeholders before running install.sh.
+[user]
+	name = YOUR NAME
+	email = you@example.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
+[alias]
+	last = log -1 --stat
+	undo = reset --soft HEAD~1
